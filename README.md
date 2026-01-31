@@ -1,16 +1,11 @@
-# login_page
+# Login Page 🔐
 
-A new Flutter project.
+A Flutter authentication page with **Firebase Auth** integration. Supports email/password login and **Google Sign-In**. Demonstrates secure user authentication, session management, and Auth integration.
 
-## Getting Started
+**Tech Stack**: Flutter, Dart, Firebase Auth, Google Sign-In
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+Built to demonstrate authentication implementation and third-party login.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="507" height="1080" alt="Screenshot_1" src="https://github.com/user-attachments/assets/6d069dce-77f5-430c-8e7d-47532c73d7ca" />
